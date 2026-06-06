@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hoodie_black",
+    "category": "👕 Одежда",
+    "name": "ONE TO 1 Hoodie Black",
+    "price": "45€",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "Чёрное худи ONE TO 1. Универсальный стиль."
+  },
+  {
+    "id": "tshirt_white",
+    "category": "👕 Одежда",
+    "name": "ONE TO 1 T-Shirt White",
+    "price": "25€",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "Белая футболка ONE TO 1."
+  },
+  {
+    "id": "cap_black",
+    "category": "🎒 Аксессуары",
+    "name": "ONE TO 1 Cap Black",
+    "price": "20€",
+    "sizes": [
+      "One size"
+    ],
+    "description": "Чёрная кепка ONE TO 1."
+  }
+]
